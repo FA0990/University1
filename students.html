@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Students</title>
+
+<!-- مهم جدًا للموبايل -->
+<meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html, body{
+    width:100%;
+    height:100%;
+}
+
+body{
+    background:linear-gradient(135deg,#fff,#ffd6eb);
+    font-family:Tahoma;
+
+    /* شاشة كاملة */
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+.box{
+    width:100%;
+    max-width:900px;
+    min-height:100vh; /* الصفحة تغطي كامل الشاشة */
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 0 25px #ff9ad5;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+}
+
+h1{
+    color:#ff008c;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+p, ul{
+    margin-bottom:15px;
+    line-height:1.7;
+}
+
+.nav{
+    display:flex;
+    justify-content:space-between;
+    margin-top:auto; /* الزر أسفل الصفحة */
+}
+
+a{
+    text-decoration:none;
+    background:#ff008c;
+    color:white;
+    padding:10px 25px;
+    border-radius:20px;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h1>الاهتمام بالطلاب وقيم الجامعة</h1>
+
+<p>
+تحرص جامعة البيان على توفير بيئة تعليمية آمنة ومحفزة، تقوم على الاحترام المتبادل،
+والالتزام بالقيم الأكاديمية، والانضباط، والتعاون بين الطلاب والأساتذة.
+</p>
+
+<ul>
+<li>تطوير مهارات الطلاب علمياً وعملياً</li>
+<li>الالتزام بالقوانين واللوائح</li>
+<li>تعزيز روح الاحترام والمسؤولية</li>
+</ul>
+
+<div class="nav">
+<a href="intro.html">⬅ Back</a>
+<a href="service.html">Next ➡</a>
+</div>
+</div>
+
+</body>
+</html>
